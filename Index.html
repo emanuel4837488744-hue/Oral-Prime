@@ -1205,6 +1205,46 @@
             max-width: 100%;
             height: auto;
         }
+        /* Corrigir estouro no celular */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Corrigir mapa */
+.map-container {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+}
+
+/* Ajustar cards */
+.contact-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.contact-card {
+  flex: 1 1 100%;
+}
+
+/* Melhorar no desktop */
+@media (min-width: 768px) {
+  .contact-card {
+    flex: 1 1 45%;
+  }
+}
     </style>
 </head>
 <body>
