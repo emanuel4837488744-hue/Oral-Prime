@@ -2,6 +2,28 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <!--
+        Viewport configuration: width=device-width, initial-scale=1.0
+
+        Justification: Across previous commits this tag oscillated between
+        initial-scale=0.9 (ac861f3), initial-scale=1.5 (f513cf4) and
+        initial-scale=1.0 (06d9133, 6c70f17, a3c7383, b52e8c9, 6452b15).
+        The value 1.0 is the correct, standard responsive setting because:
+          - width=device-width matches the layout viewport to the device's
+            actual CSS pixel width, so the responsive media queries defined
+            in this file (e.g. @media max-width: 768px) fire reliably on
+            phones, tablets and desktops alike.
+          - initial-scale=1.0 renders one CSS pixel per device-independent
+            pixel, avoiding the zoomed-out look produced by values < 1 (like
+            0.9, which shrinks the page and makes text harder to read on
+            small screens) and the zoomed-in / horizontal-scroll problems
+            produced by values > 1 (like 1.5, which clips the hero layout
+            on mobile).
+          - We intentionally do NOT set maximum-scale or user-scalable=no,
+            so users can still pinch-zoom for accessibility.
+        This is the Google / MDN recommended default for responsive sites
+        and gives consistent behavior across mobile, tablet and desktop.
+    -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oral Prime - Taguatinga | Seu Sorriso Novo em 1 Dia</title>
     <meta name="description" content="Oral Prime Odontologia em Taguatinga. Seu sorriso novo em 1 DIA, SEM DOR e SEM DESGASTE! + de 20.000 facetas em 1 ANO. Agende agora!">
